@@ -164,6 +164,23 @@
   - `DeathStranding.Fix.asi`
 </details>
 <details><summary>
+
+### Death Stranding 2
+</summary>
+
+  - Force AA mode (None, SMAA, TAA or PICO)
+
+#### Installation
+
+- **Note:** ***Please make sure any executable hex edits are removed/reverted first***.
+  - Extract the following contents of the release zip into the game root folder.
+  - Rename `dinput8.dll` from folder `!ASI_Loader_x64` to `version.dll` and copy to game folder.
+  - `version.ini`
+  - `DeathStranding2.NoTAA.asi`
+
+#### Last tested game version: 1.10 (2 July 2026)
+</details>
+<details><summary>
   
 ### Elden Ring
 </summary>
