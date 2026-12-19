@@ -24,7 +24,7 @@
 
 - Keep Global Illumination setting at Medium level or below to avoid lighting or shadow glitches. 
 
-#### Last tested game version: 1.3.2 (29 October 2026)
+#### Last tested game version: 1.4.1 (16 December 2026)
 </details>
 <details><summary>
 

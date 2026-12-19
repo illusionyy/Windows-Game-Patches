@@ -56,7 +56,7 @@ void DisableTAA(void)
 
     const unsigned char patch1[] = { 0x90, 0x90 };
 
-    WritePatchPattern(L"44 38 AF A6 00 00 00 75 04", patch1, sizeof(patch1), L"Disable TAA", 7);
+    WritePatchPattern(L"44 38 AF ?? 00 00 00 75 04", patch1, sizeof(patch1), L"Disable TAA", 7);
 
     // 0000000140EC2645 | 45:84F6              | test r14b, r14b |
     // 0000000140EC2648 | 0F84 3C090000        | je 007firstlight.140EC2F8A         -->     0000000140EC2648 | 0F85 3C090000        | jne 007firstlight.140EC2F8A 
@@ -65,7 +65,7 @@ void DisableTAA(void)
 
     const unsigned char patch2[] = { 0x85 };
 
-    WritePatchPattern(L"45 84 F6 0F 84 ?? ?? ?? ?? 0F B6 84 24 CF 00 00 00", patch2, sizeof(patch2), L"Disable Jitter", 4);
+    WritePatchPattern(L"45 84 ?? 0F 84 ?? ?? ?? ?? 0F B6 84 24 ?? 00 00 00", patch2, sizeof(patch2), L"Disable Jitter", 4);
 }
 
 DWORD __stdcall Main(void*)
